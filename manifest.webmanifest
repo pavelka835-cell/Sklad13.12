@@ -1,0 +1,31 @@
+{
+  "name": "Skladík — Skladové zásoby",
+  "short_name": "Skladík",
+  "description": "Mobilní PWA aplikace ve stylu Android Material Design 3 pro vedení skladových zásob, pohybů a záloh.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8F9FF",
+  "theme_color": "#0061A4",
+  "lang": "cs",
+  "categories": [
+    "business",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
